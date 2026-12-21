@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#1F5EA8</color>
+    <color name="primary_dark">#164577</color>
+    <color name="screen_background">#FBFBFE</color>
+    <color name="item_background">#E1E3EC</color>
+    <color name="text_primary">#1B1C22</color>
+    <color name="text_secondary">#5A5C68</color>
+    <color name="star_active">#F9A825</color>
+    <color name="star_inactive">#6F717D</color>
+</resources>

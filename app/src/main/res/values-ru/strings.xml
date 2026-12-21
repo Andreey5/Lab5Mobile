@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Поиск рейсов</string>
+    <string name="search_hint">Введите аэропорт вылета</string>
+    <string name="favorites_title">Избранные маршруты</string>
+    <string name="suggestions_title">Аэропорты</string>
+    <string name="flights_from">Рейсы из %1$s</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="no_favorites">Избранных маршрутов пока нет</string>
+    <string name="error_message">Не удалось прочитать базу данных</string>
+    <string name="depart">ВЫЛЕТ</string>
+    <string name="arrive">ПРИБЫТИЕ</string>
+    <string name="add_favorite">Добавить маршрут в избранное</string>
+    <string name="remove_favorite">Убрать маршрут из избранного</string>
+</resources>

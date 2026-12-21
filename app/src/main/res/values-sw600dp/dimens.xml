@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">32dp</dimen>
+    <dimen name="item_padding">24dp</dimen>
+    <dimen name="item_spacing">12dp</dimen>
+    <dimen name="text_label">13sp</dimen>
+    <dimen name="text_item">20sp</dimen>
+    <dimen name="text_section">22sp</dimen>
+</resources>
